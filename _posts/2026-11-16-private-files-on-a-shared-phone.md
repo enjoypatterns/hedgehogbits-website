@@ -42,6 +42,7 @@ A vault with its own password protects files even from someone who can unlock th
 - **Your password is visible while you type it.** The field is a name field, so it shows letters. Type it when nobody is looking.
 - **Storage usage can be seen.** *Settings → General → iPhone Storage* shows how much space each app uses.
 - **Delete originals.** After moving photos into the vault, remove them from Photos and empty *Recently Deleted*.
+{% include post-link.html slug="iphone-lock-screen-privacy" prefix="- **Check the Lock Screen.** Message previews and widgets can be read without unlocking. See " text="iPhone Lock Screen privacy" suffix="." %}
 
 ## If you don't feel safe
 

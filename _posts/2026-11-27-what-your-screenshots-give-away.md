@@ -59,6 +59,8 @@ Our free [photo blurrer]({{ '/tools/photo-blur/' | relative_url }}) does this in
 
 Turn off message previews on the lock screen and in banners: go to **Settings → Notifications → Show Previews** and choose **When Unlocked** or **Never**. A Focus such as **Do Not Disturb** also stops most new notifications appearing while you capture the screen.
 
+{% include post-link.html slug="iphone-lock-screen-privacy" prefix="For what a locked phone shows to anyone who picks it up, see " text="iPhone Lock Screen privacy" suffix="." %}
+
 ## After you've shared it
 
 Screenshots are saved to your photo library like any other picture. With iCloud Photos turned on, they appear on your other devices too, and deleting one moves it to **Recently Deleted** for about 30 days. [Where hidden photos on iPhone actually go]({{ site.baseurl }}{% post_url 2026-11-12-where-hidden-photos-on-iphone-actually-go %}) explains how the library and iCloud handle them.
