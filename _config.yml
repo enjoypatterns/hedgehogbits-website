@@ -55,6 +55,12 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-paginate
+
+# Blog list: 6 posts per page. Page 1 is /blog/, then /blog/page/2/ and so on.
+# jekyll-paginate (v1, supported by GitHub Pages) only paginates blog/index.html.
+paginate: 6
+paginate_path: "/blog/page/:num/"
 
 feed:
   path: feed.xml
