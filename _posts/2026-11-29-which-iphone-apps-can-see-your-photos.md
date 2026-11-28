@@ -70,6 +70,8 @@ Below these, **Precise Location** decides whether the app gets your exact spot o
 
 Few apps need **Always**. If an app has it and you don't know why, change it to **While Using the App**.
 
+{% include post-link.html slug="who-can-see-my-location-on-iphone" prefix="Apps are only half of it. For the people you share your location with, see " text="who can see my location on iPhone" suffix="." %}
+
 ## Contacts
 
 Since iOS 18, you can share just some of your contacts with an app instead of the whole list ([TechCrunch](https://techcrunch.com/2024/06/12/ios-18-cracks-down-on-apps-asking-for-full-address-book-access)). In **Settings → Privacy & Security → Contacts**, tap an app, choose **Limited Access** and pick who it can see.
