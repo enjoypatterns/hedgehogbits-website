@@ -51,6 +51,8 @@ It does **not** open Hedgehog Bits. The vault uses its own password and its own 
 
 Apple may need Find My turned off before a repair, or may offer a repair mode that keeps it on. The steps depend on your iOS version, so check [Apple's article](https://support.apple.com/109519) at the time. Turn Find My back on when you get the phone back.
 
+{% include post-link.html slug="stolen-device-protection-on-iphone" prefix="If you use " text="Stolen Device Protection" suffix=", you'll need to turn it off before you can turn off Find My. Do it at home, where there's no hour's wait." %}
+
 ## 6. When it comes back
 
 - Check that your apps and data are as you left them.

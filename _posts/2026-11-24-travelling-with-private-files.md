@@ -54,6 +54,7 @@ Border officials in many countries have broad powers to inspect devices, and the
 ## If your phone is lost or stolen
 
 - Use Find My to locate, lock or erase it.
+{% include post-link.html slug="stolen-device-protection-on-iphone" prefix="- Before you go, turn on " text="Stolen Device Protection" suffix=", so someone who has seen your passcode can't quickly take over your Apple Account." %}
 - The vault is protected by its own encryption and password, separate from your device passcode.
 - When you have a replacement, install Hedgehog Bits and restore your backup, or tap **Join a Synced Vault…** if you use sync.
 
