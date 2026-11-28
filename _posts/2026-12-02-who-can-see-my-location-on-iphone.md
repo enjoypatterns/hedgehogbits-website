@@ -57,6 +57,8 @@ Photos can carry a location too. Our free [photo metadata remover]({{ '/tools/ph
 
 Even if they aren't told directly, your location will no longer appear for them, which they may notice. If the person you're thinking about could react badly, plan for your safety first; [keeping private files private on a shared phone]({{ site.baseurl }}{% post_url 2026-11-16-private-files-on-a-shared-phone %}) has some starting points.
 
+{% include post-link.html slug="can-someone-spy-on-my-iphone" prefix="If you think someone may have more than your location, see " text="can someone spy on my iPhone?" suffix="" %}
+
 ## If a tracker is moving with you
 
 Small trackers like AirTags are meant for finding keys and bags, but one could be slipped into a bag or car. Your iPhone watches for this. If someone else's AirTag, AirPods or other Find My accessory is travelling with you, away from its owner, you'll see an alert such as **AirTag Found Moving With You**. Since iOS 17.5, iPhone can also alert you to compatible trackers from other companies ([Apple Support](https://support.apple.com/en-us/119874)).

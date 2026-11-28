@@ -59,7 +59,7 @@ If you've set up a **Medical ID** and allowed it on the Lock Screen, anyone can 
 
 ## What the Lock Screen settings don't cover
 
-These settings decide what shows while the phone is locked. Once someone has your passcode, they can see everything that isn't protected separately. If someone else knows it, read [keeping private files private on a shared phone]({{ site.baseurl }}{% post_url 2026-11-16-private-files-on-a-shared-phone %}). If you worry about it being stolen, see what [Stolen Device Protection]({{ site.baseurl }}{% post_url 2026-11-30-stolen-device-protection-on-iphone %}) adds.
+These settings decide what shows while the phone is locked. Once someone has your passcode, they can see everything that isn't protected separately. {% include post-link.html slug="can-someone-spy-on-my-iphone" prefix="If you think someone already has access, see " text="what to check if someone may be spying on your iPhone" suffix="." %} If someone else knows it, read [keeping private files private on a shared phone]({{ site.baseurl }}{% post_url 2026-11-16-private-files-on-a-shared-phone %}). If you worry about it being stolen, see what [Stolen Device Protection]({{ site.baseurl }}{% post_url 2026-11-30-stolen-device-protection-on-iphone %}) adds.
 
 ## Related
 
