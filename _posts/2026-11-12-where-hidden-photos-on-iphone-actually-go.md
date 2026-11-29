@@ -38,6 +38,8 @@ How well they are protected in iCloud depends on a setting:
 
 If iCloud Photos is off, your photo library, including hidden photos, is normally part of your iCloud Backup instead. The same rule applies: Apple holds the keys unless Advanced Data Protection is on.
 
+{% include post-link.html slug="is-icloud-encrypted" prefix="For what else Apple can and can't unlock, see " text="is iCloud encrypted?" suffix="" %}
+
 ## Recently Deleted keeps them for a while
 
 Deleting a photo moves it to **Recently Deleted**, where it stays for about 30 days. That album is also locked behind Face ID or your passcode, but the photo isn't gone until you empty it.

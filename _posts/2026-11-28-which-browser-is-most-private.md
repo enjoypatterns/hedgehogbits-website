@@ -40,7 +40,7 @@ Three things matter most:
 
 Safari blocks cookies set by other websites (*cross-site cookies*) and limits known trackers, all switched on by default. Since iOS 26, it also tries to stop websites recognising your phone from its technical details (*fingerprinting*) in all browsing, not just private tabs ([9to5Mac](https://9to5mac.com/2025/07/29/with-ios-26-safari-will-counter-one-of-the-webs-most-invasive-tracking-methods/)).
 
-Your Safari history, tab groups and passwords are end-to-end encrypted in iCloud by default. Bookmarks are too, but only if you turn on Advanced Data Protection ([Apple](https://support.apple.com/102651)). Apple's main business is selling devices, not advertising.
+Your Safari history, tab groups and passwords are end-to-end encrypted in iCloud by default. Bookmarks are too, but only if you turn on Advanced Data Protection ([Apple](https://support.apple.com/102651)). {% include post-link.html slug="is-icloud-encrypted" prefix="See " text="is iCloud encrypted?" suffix=" for what that setting changes." %} Apple's main business is selling devices, not advertising.
 
 ### Chrome
 
