@@ -21,7 +21,7 @@ That kind of privacy is about everyday situations, so the answers are mostly pra
 
 ## Start with what iPhone already offers
 
-- **Lock or hide individual apps.** Recent versions of iOS let you require Face ID for an app, or hide it in a locked folder. Touch and hold the app icon to see the options.
+- **Lock or hide individual apps.** Recent versions of iOS let you require Face ID for an app, or hide it in a locked folder. Touch and hold the app icon to see the options.{% include post-link.html slug="how-to-lock-an-app-on-iphone" prefix=" See " text="how to lock an app on iPhone" suffix=" for what a lock does and doesn't hide." %}
 - **Keep the Hidden album out of view.** In Photos settings you can choose whether the Hidden album is shown at all.
 - **Check what shows up elsewhere.** Photo widgets, Memories and shared albums can surface pictures you didn't expect.
 - **Be careful with shared Apple Accounts.** If a family shares one account, iCloud Photos puts the same library on every device.

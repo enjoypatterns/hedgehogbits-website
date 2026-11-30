@@ -56,7 +56,7 @@ Find My can't be turned off at all while Stolen Device Protection is on.
 
 ### It doesn't hide what's on the phone
 
-Anyone with your passcode can still unlock the phone and open Photos, Messages, Mail and any app you haven't locked. For things that must stay private, use a vault with its own password. Hedgehog Bits, for example, doesn't open with the device passcode, so a thief who knows the passcode still can't open the vault.
+Anyone with your passcode can still unlock the phone and open Photos, Messages, Mail and any app you haven't locked. {% include post-link.html slug="how-to-lock-an-app-on-iphone" prefix="See " text="how to lock an app on iPhone" suffix=" for what a lock covers. " %}For things that must stay private, use a vault with its own password. Hedgehog Bits, for example, doesn't open with the device passcode, so a thief who knows the passcode still can't open the vault.
 
 ### It doesn't help at home, by default
 
