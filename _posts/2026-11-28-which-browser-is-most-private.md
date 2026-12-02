@@ -71,7 +71,7 @@ DuckDuckGo's browser blocks known third-party trackers and their cookies by defa
 - **Signing in.** Signed in to Google, Microsoft or Facebook, you're recognised on their websites in any browser.
 - **Your search engine.** It sees everything you search for. You can change it in any browser's settings.
 - **Private windows** stop your device remembering what you did, not the websites. [Our guide to incognito mode]({{ site.baseurl }}{% post_url 2026-11-10-what-incognito-mode-does-and-does-not-do %}) explains the difference.
-- **Your network.** On its own, a browser doesn't hide which websites you visit from your Wi-Fi or mobile provider. Safari can, if you pay for iCloud+ and use Private Relay; otherwise see [what a VPN does and doesn't do]({{ site.baseurl }}{% post_url 2026-11-26-what-a-vpn-does-and-does-not-do %}).
+- **Your network.** On its own, a browser doesn't hide which websites you visit from your Wi-Fi or mobile provider. Safari can, if you pay for iCloud+ and use Private Relay{% include post-link.html slug="what-is-icloud-private-relay" prefix=" (see " text="what iCloud Private Relay hides" suffix=")" %}; otherwise see [what a VPN does and doesn't do]({{ site.baseurl }}{% post_url 2026-11-26-what-a-vpn-does-and-does-not-do %}).
 
 ## Tighten Safari on iPhone
 

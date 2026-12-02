@@ -96,7 +96,7 @@ Most VPN providers have an iPhone app that sets everything up for you. When you 
 
 If you pay for iCloud storage, you may already have something similar. **iCloud Private Relay** sends your Safari browsing through two separate companies: the first, run by Apple, sees your internet address but not which website you're visiting, and the second, run by a partner company, sees the website but not your address. So no single company, not even Apple, sees both.
 
-It's different from a VPN in a few ways. It covers Safari, plus some other traffic, but not everything every app does. By default, websites still see roughly which area you're in, rather than a different country. And it isn't offered in every country. To check it, go to **Settings**, tap your name, then **iCloud → Private Relay**.
+It's different from a VPN in a few ways. It covers Safari, plus some other traffic, but not everything every app does. By default, websites still see roughly which area you're in, rather than a different country. And it isn't offered in every country. To check it, go to **Settings**, tap your name, then **iCloud → Private Relay**.{% include post-link.html slug="what-is-icloud-private-relay" prefix=" See " text="what iCloud Private Relay hides and what it doesn't" suffix=" for the details." %}
 
 ## A VPN from work
 
