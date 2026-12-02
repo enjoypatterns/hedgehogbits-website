@@ -69,7 +69,7 @@ Some networks need to see or filter traffic, such as at work, at school or with 
 
 ## Hide My Email
 
-iCloud+ also includes **Hide My Email**. When a website asks for your email address in Safari, tap **Hide My Email** above the keyboard to create a random address that forwards to your real one ([Apple's guide](https://support.apple.com/guide/iphone/use-hide-my-email-iphbb888fde2/ios)). If that address starts getting spam, you can delete it without changing your own.
+iCloud+ also includes **Hide My Email**. When a website asks for your email address in Safari, tap **Hide My Email** above the keyboard to create a random address that forwards to your real one ([Apple's guide](https://support.apple.com/guide/iphone/use-hide-my-email-iphbb888fde2/ios)). If that address starts getting spam, you can delete it without changing your own.{% include post-link.html slug="can-emails-track-you" prefix=" To stop emails tracking when you open them, see " text="Mail Privacy Protection on iPhone" suffix="." %}
 
 ## Related
 
