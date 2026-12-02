@@ -63,7 +63,7 @@ Turn off message previews on the lock screen and in banners: go to **Settings â†
 
 ## After you've shared it
 
-Screenshots are saved to your photo library like any other picture. With iCloud Photos turned on, they appear on your other devices too, and deleting one moves it to **Recently Deleted** for about 30 days. [Where hidden photos on iPhone actually go]({{ site.baseurl }}{% post_url 2026-11-12-where-hidden-photos-on-iphone-actually-go %}) explains how the library and iCloud handle them.
+Screenshots are saved to your photo library like any other picture. With iCloud Photos turned on, they appear on your other devices too, and deleting one moves it to **Recently Deleted** for about 30 days.{% include post-link.html slug="are-deleted-photos-really-gone" prefix=" Copies can survive elsewhere too: see " text="are deleted photos really gone?" suffix="" %} [Where hidden photos on iPhone actually go]({{ site.baseurl }}{% post_url 2026-11-12-where-hidden-photos-on-iphone-actually-go %}) explains how the library and iCloud handle them.
 
 Screenshots of documents, like a passport page, a prescription or a bank letter, are worth deleting once they've done their job, or keeping somewhere private. Our guide to [storing ID, medical and tax documents]({{ site.baseurl }}{% post_url 2026-11-18-storing-id-medical-and-tax-documents-on-iphone %}) covers where they're safest.
 

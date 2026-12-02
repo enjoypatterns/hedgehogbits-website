@@ -42,7 +42,7 @@ If iCloud Photos is off, your photo library, including hidden photos, is normall
 
 ## Recently Deleted keeps them for a while
 
-Deleting a photo moves it to **Recently Deleted**, where it stays for about 30 days. That album is also locked behind Face ID or your passcode, but the photo isn't gone until you empty it.
+Deleting a photo moves it to **Recently Deleted**, where it stays for about 30 days. That album is also locked behind Face ID or your passcode, but the photo isn't gone until you empty it.{% include post-link.html slug="are-deleted-photos-really-gone" prefix=" For the other places a deleted photo can survive, see " text="are deleted photos really gone?" suffix="" %}
 
 ## Shared albums and Shared Library are separate
 
