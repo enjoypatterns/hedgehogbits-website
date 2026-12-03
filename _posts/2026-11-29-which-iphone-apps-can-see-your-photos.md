@@ -102,3 +102,4 @@ If you're worried that another person has access to your phone or accounts, **Se
 - [What your screenshots give away]({{ site.baseurl }}{% post_url 2026-11-27-what-your-screenshots-give-away %})
 - [Which browser is most private?]({{ site.baseurl }}{% post_url 2026-11-28-which-browser-is-most-private %})
 - [What to check before trusting a vault app]({{ site.baseurl }}{% post_url 2026-11-11-what-to-check-before-trusting-a-vault-app %})
+{% include post-link.html slug="what-is-meta-muse" prefix="- " text="What is Meta Muse? What it can do and the data it collects" %}

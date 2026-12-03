@@ -68,5 +68,5 @@ The same list applies when you move photos into a vault and delete the originals
 ## Related
 
 - [Where hidden photos on iPhone actually go]({{ site.baseurl }}{% post_url 2026-11-12-where-hidden-photos-on-iphone-actually-go %})
-- [Is iCloud encrypted? What Apple can and can't see]({{ site.baseurl }}{% post_url 2026-12-04-is-icloud-encrypted %})
+- [Is iCloud encrypted? What Apple can and can't see]({{ site.baseurl }}{% post_url 2026-12-05-is-icloud-encrypted %})
 - [Selling or trading in your iPhone without losing your vault]({{ site.baseurl }}{% post_url 2026-11-22-selling-or-trading-in-your-iphone %})

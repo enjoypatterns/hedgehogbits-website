@@ -74,5 +74,5 @@ iCloud+ also includes **Hide My Email**. When a website asks for your email addr
 ## Related
 
 - [VPNs: what they do and what they don't]({{ site.baseurl }}{% post_url 2026-11-26-what-a-vpn-does-and-does-not-do %})
-- [Is iCloud encrypted? What Apple can and can't see]({{ site.baseurl }}{% post_url 2026-12-04-is-icloud-encrypted %})
+- [Is iCloud encrypted? What Apple can and can't see]({{ site.baseurl }}{% post_url 2026-12-05-is-icloud-encrypted %})
 - [Incognito mode: what it does and what it doesn't]({{ site.baseurl }}{% post_url 2026-11-10-what-incognito-mode-does-and-does-not-do %})
