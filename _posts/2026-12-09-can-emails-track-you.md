@@ -36,7 +36,7 @@ According to [Apple's guide](https://support.apple.com/guide/iphone/use-mail-pri
 - **hides your IP address**, so senders "can't link it to your other online activity or determine your exact location";
 - **hides whether you opened the email**: it "prevents senders from seeing if you've opened the email message they sent you."
 
-It's built into Apple's Mail app, and Apple doesn't list iCloud+ as a requirement, unlike [Private Relay]({{ site.baseurl }}{% post_url 2026-12-07-what-is-icloud-private-relay %}) and Hide My Email.
+It's built into Apple's Mail app, and Apple doesn't list iCloud+ as a requirement, unlike [Private Relay]({{ site.baseurl }}{% post_url 2026-12-08-what-is-icloud-private-relay %}) and Hide My Email.
 
 ## How to turn it on
 
@@ -71,6 +71,6 @@ If you'd rather a company didn't have your real address at all, iCloud+ includes
 
 ## Related
 
-- [iCloud Private Relay: what it hides and what it doesn't]({{ site.baseurl }}{% post_url 2026-12-07-what-is-icloud-private-relay %})
+- [iCloud Private Relay: what it hides and what it doesn't]({{ site.baseurl }}{% post_url 2026-12-08-what-is-icloud-private-relay %})
 - [Safari vs Chrome vs Firefox: which browser is most private?]({{ site.baseurl }}{% post_url 2026-11-28-which-browser-is-most-private %})
 - [What your screenshots give away, and how to share safely]({{ site.baseurl }}{% post_url 2026-11-27-what-your-screenshots-give-away %})

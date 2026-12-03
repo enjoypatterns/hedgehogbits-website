@@ -25,7 +25,7 @@ Muse is a personal *AI agent*: software that carries out tasks for you, not just
 
 ## What Muse can do
 
-Meta describes Muse as an agent that "can open a browser, fill out forms, and negotiate on their behalf" ([Meta](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)). You chat with it in the Muse app or in WhatsApp. In practice, it can:
+Meta describes Muse as an agent that "can open a browser, fill out forms, and negotiate on their behalf" ([Meta](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)). You chat with it in the Muse app or in WhatsApp. It can:
 
 - **use the apps you connect**, which Meta calls *Connectors*, such as email, calendar and Instagram, to sort your inbox or turn a saved recipe into a shopping list;
 - **keep working after you close the app**, and come back when it needs your approval;
@@ -38,7 +38,7 @@ In the UK, it's for anyone aged 18 and over, and free for most uses, with paid p
 
 ### Act without asking, for important things
 
-By default, Muse asks before "sending an email or making a purchase". You can change when it asks, and an "Allow always" approval applies to that one site or task ([Muse](https://muse.ai/security-and-privacy)). Many Connectors can also be set to read only, so Muse can see your calendar but not send invitations.
+By default, Muse asks before "sending an email or making a purchase". You can change when it asks, and an "Allow always" approval applies to that one site or task ([Muse](https://muse.ai/security-and-privacy)).
 
 ### See your passwords and card details
 
@@ -54,7 +54,7 @@ Every Muse has its own *virtual machine*: a computer in Meta's cloud that holds 
 
 ### Get everything right
 
-Meta writes that Muse "can and will still make mistakes" ([How We Built Safety Into Muse](https://security.muse.ai)). Muse reads web pages and emails, and some may be written to trick it, an attack called *prompt injection*. Meta has layered defences against this, but check what it plans before you approve.
+Meta writes that Muse "can and will still make mistakes" ([How We Built Safety Into Muse](https://security.muse.ai)). Muse reads web pages and emails, and some may be written to trick it, an attack called *prompt injection*. Check what it plans before you approve.
 
 ## What data Muse collects
 
@@ -75,16 +75,21 @@ This is the setting most people miss. Using your interactions to train Meta's AI
 
 To turn it off, open Muse's **Settings**, go to **Data controls** and switch off the training toggle. Meta says "changes to this setting also apply to previous interactions".
 
+## Can Muse see your photos, videos and documents?
+
+Only the ones that reach it. Muse sees what you share in a chat, and files in the apps you connect, such as attachments in your email or posts you've saved on Instagram. Anything you share becomes part of your interactions, so it can be used for training unless you turn that off.
+
+The safest place for a passport scan or a private photo is somewhere no agent is connected to. Hedgehog Bits has [its own camera and document scanner]({{ '/features/' | relative_url }}): photos, videos and scans go straight into the [encrypted]({{ site.baseurl }}{% post_url 2026-10-24-how-hedgehog-bits-encrypts-your-files %}) vault, never into your photo library or inbox. Sharing one out of the vault, or taking a screenshot of it, creates an ordinary copy again.
+
 ## Settings worth changing first
 
 1. **Training:** turn it off in **Data controls**, as above.
 2. **Connectors:** connect only what a task needs, and choose read-only access where you can. Disconnecting stops new data flowing, but what Muse already learnt may stay in its memories.
 3. **Memory:** ask Muse what it remembers, and ask it to forget anything you'd rather it didn't keep. Meta says it forgets "to the best of its ability", and that after you delete a message, Muse may still remember what it learnt from it. {% include post-link.html slug="are-deleted-photos-really-gone" prefix="That's like " text="deleting a photo on iPhone" suffix=": the original is only one copy." %}
 
-For documents and photos you'd never hand to an agent, such as your passport or medical letters, keep them somewhere Muse can't reach, such as a vault with [its own password and encryption]({{ site.baseurl }}{% post_url 2026-10-24-how-hedgehog-bits-encrypts-your-files %}).
-
 ## Related
 
+{% include post-link.html slug="what-is-instinct-ai" prefix="- " text="What is Instinct AI? What it does, its limits and privacy" %}
 - [Which iPhone apps can see your photos and location?]({{ site.baseurl }}{% post_url 2026-11-29-which-iphone-apps-can-see-your-photos %})
 {% include post-link.html slug="can-emails-track-you" prefix="- " text="Can emails track you? Mail Privacy Protection on iPhone" %}
 {% include post-link.html slug="is-icloud-encrypted" prefix="- " text="Is iCloud encrypted? What Apple can and can't see" %}
