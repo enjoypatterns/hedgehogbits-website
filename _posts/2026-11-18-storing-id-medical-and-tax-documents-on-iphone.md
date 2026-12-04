@@ -43,7 +43,7 @@ The receiving app, and the person you send it to, will then have their own copy.
 
 ## Notes are documents too
 
-Account numbers, insurance policy details, recovery codes for important accounts: many people keep these in a notes app. Hedgehog Bits includes encrypted notes, saved inside the vault, so they don't sync to iCloud with your other notes.
+Account numbers, insurance policy details, recovery codes for important accounts: many people keep these in a notes app. Hedgehog Bits includes encrypted notes, saved inside the vault, so they don't sync to iCloud with your other notes.{% include post-link.html slug="how-to-lock-notes-on-iphone" prefix=" If you stay with Apple's Notes, see " text="how to lock notes on iPhone" suffix=" and what a locked note still shows." %}
 
 ## What a vault doesn't replace
 
