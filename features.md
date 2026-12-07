@@ -2,12 +2,12 @@
 title: Features
 eyebrow: Features
 description: >-
-  What Hedgehog Bits can do: an encrypted iPhone vault for notes, photos, videos and files, with folders, search, a document scanner, a decoy vault, flip-to-lock, optional sync and encrypted backups.
+  What Hedgehog Bits can do: an encrypted iPhone vault for notes, photos, videos and files, with folders, search, a document scanner, a decoy vault, flip-to-lock, removing location from photos, family folders, optional sync and encrypted backups.
 lead: >-
   A focused set of tools for keeping private things private. Everything below works
-  on your iPhone without an account, and everything except sync works offline.
+  on your iPhone without an account, and everything except sync and family folders works offline.
 permalink: /features/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 ---
 
 ## Opening the vault
@@ -30,6 +30,14 @@ Hedgehog Bits opens with a line-art hedgehog and one question: **"Who is playing
 | **Scanned documents** | Scan passports, cards and contracts with the iPhone's document scanner. The pages become one PDF, built in memory and never put in your photo library. |
 | **Documents** | Import PDFs, text files and other documents from the Files app and view them in the app. |
 | **Folders** | Create folders, move items between them, and drag a tile onto a folder to move it in. |
+
+## Remove location and details
+
+Photos and videos usually record where and when they were taken, and with which camera.
+
+- Turn on **Remove Location & Details** when you create the vault, or later in Settings, and the photos and videos you add lose those details. A photo you export later doesn't give them away.
+- Already in the vault? Touch and hold a photo or video and choose **Remove Location & Details**.
+- Photos keep their full size, and Portrait depth and HDR are kept whenever they can be. It works for JPEG, HEIC, PNG and TIFF photos and MOV and MP4 videos. Other kinds of files are kept as they are, and the app tells you if one still has its details.
 
 ## Finding and organising
 
@@ -91,6 +99,19 @@ Lose your iPhone, not your photos. **Settings → Sync** keeps the vault the sam
 - A decoy vault stays hidden in the synced copy too.
 
 Read [how to sync private files between iPhone and iPad]({{ site.baseurl }}{% post_url 2026-11-23-sync-private-files-between-iphone-and-ipad %}).
+
+## Family folders
+
+Share a private folder with the people you trust. It sits in your vault and in theirs.
+
+- **Invite someone** by the email address or phone number of their Apple Account. The invite is a QR code to show in person, or a code to send, and it works only for that account.
+- **Choose who can add** photos and files and who can only look. Members can rename or delete only what they added; the person who made the folder can change anything.
+- **Everything stays encrypted**, so not even Apple can look inside. The folder is kept in the iCloud of the person who made it, and uses their iCloud storage.
+- **Short on space?** Turn off **Download Photos and Videos** to keep small previews; a photo or video downloads when you open it.
+- **Removed someone?** **Start Fresh** moves everything into a new folder they can never open.
+- Making a family folder is part of Hedgehog Bits Plus. **Joining one is free**, and what others add doesn't count toward your 25 free items.
+
+Someone who can see a photo can save it or show it to others, so only invite people you trust. The [security page]({{ '/security/' | relative_url }}#family-folders) explains how family folders are protected.
 
 ## Backup and moving to a new iPhone
 
@@ -155,6 +176,7 @@ The cover is a set of ten complete games with personal bests, styled to look cal
       <li><strong>No item limit</strong></li>
       <li><strong>Decoy vault</strong>, with its own password</li>
       <li><strong>Optional, safe sync</strong> through your iCloud or a folder you choose</li>
+      <li><strong>Family folders</strong> to share with people you trust (joining one is free)</li>
     </ul>
     <p class="muted">Prices are shown in your currency on the App Store.</p>
   </div>
@@ -166,6 +188,6 @@ Nothing you've stored is ever locked away. With or without Plus, everything in y
 
 - iPhone with {{ site.app.os_requirement }}
 - About as much free storage as the files you want to keep
-- No network connection needed, except for sync
+- No network connection needed, except for sync and family folders
 
 <div class="actions">{% include app-store-button.html %}<a class="button button-secondary" href="{{ '/security/' | relative_url }}">Security design</a></div>

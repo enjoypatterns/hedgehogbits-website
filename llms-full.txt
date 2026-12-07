@@ -35,7 +35,8 @@ A 50-second silent video of the app and a step-by-step walkthrough with screensh
 - Data is stored on the iPhone and, by default, excluded from iCloud backups, computer backups and Quick Start phone-to-phone transfer.
 - Optional sync (Hedgehog Bits Plus): through the user's own iCloud (a private CloudKit database only the app uses) or a folder chosen in the Files app, such as Google Drive or Dropbox. Only ciphertext leaves the iPhone; the storage provider sees file counts, sizes and timing, not names or contents. Another device joins with "Join a Synced Vault…" and the password.
 - Optional iPhone backups: Settings → Include in iPhone Backups lets the encrypted vault into iCloud or computer backups.
-- The encryption key is derived from the user's password on the device. The developers never receive data or passwords.
+- Family folders (making one needs Plus; joining is free): a folder shared with invited Apple Accounts through an iCloud share (CloudKit) in the maker's iCloud, never open to "anyone with the link". It has its own random 256-bit key, carried only in the invite (a QR code or copied code), so iCloud holds ciphertext only and sees the members, file counts, sizes and timing. Members can be view-only; removed members keep what was already on their phone, and Start Fresh moves everything to a new folder with a new key. The app keeps the invited email address or phone number in the encrypted vault.
+- The vault's encryption key is derived from the user's password on the device. The developers never receive data or passwords.
 - There is no password recovery and no back door. A forgotten password means the vault cannot be opened.
 - Users can also move or back up the vault themselves with an encrypted export file.
 
@@ -43,6 +44,7 @@ A 50-second silent video of the app and a step-by-step walkthrough with screensh
 
 - Notes: written and edited inside the vault, encrypted on every save.
 - Photos: import from the photo library; after the batch is encrypted and saved, the app can offer to remove the originals from Photos.
+- Remove Location & Details (optional, free): photos and videos added lose location, dates and camera details; also per item from the long-press menu. Portrait depth and HDR are kept when they can be.
 - Videos and audio: played inside the vault, decrypted piece by piece as they stream.
 - Camera: capture photos and videos directly into the vault, bypassing the photo library.
 - Documents: PDFs, text and other files from the Files app, viewed in the app or via Quick Look.

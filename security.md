@@ -3,17 +3,17 @@ title: Security design
 eyebrow: Security
 description: >-
   How Hedgehog Bits protects your data: Argon2id, per-item keys, chunked
-  AES-256-GCM, iOS hardening, optional encrypted sync and backups, and known limitations.
+  AES-256-GCM, iOS hardening, optional encrypted sync and backups, family folders, and known limitations.
 lead: >-
   This page describes how the vault is built, what it protects against and where its
   limits are. We would rather you understand the design than take it on trust.
 permalink: /security/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 ---
 
 ## Summary
 
-- Your data is encrypted on your iPhone. It leaves the phone only if you turn on sync or iPhone backups, or export a backup, and then only encrypted.
+- Your data is encrypted on your iPhone. It leaves the phone only if you turn on sync or iPhone backups, export a backup, or put it in a family folder, and then only encrypted.
 - There is no server of ours, no account and no recovery mechanism. Only your password can open the vault.
 - The design uses standard primitives: **Argon2id**, **HKDF** and **AES-256-GCM**, through Apple CryptoKit and libsodium.
 
@@ -67,6 +67,17 @@ Both are optional and off until you turn them on. Neither decrypts anything: wha
 - **Merging is safe.** Files go up before the index that names them, so another device never sees half a change. A note edited on two devices keeps both versions.
 - **iPhone backups** include the encrypted vault in your iCloud or computer backups, so restoring a whole phone brings it back.
 
+## Family folders
+
+A family folder is shared with people you invite, so it works differently from the rest of the vault.
+
+- **Its own key.** Each folder has a random 256-bit key, not one made from anyone's password. Its files, thumbnails and index are encrypted with it exactly as the vault's are with the master key. On each member's iPhone, the key is kept inside their own encrypted vault.
+- **The invite carries the key.** An invite (a QR code or a code you send) holds the folder's key and name, so it never goes through iCloud. Treat an invite like a key: show the QR code in person where you can.
+- **iCloud decides who gets in.** The folder is an iCloud share in the maker's iCloud, open only to the Apple Accounts the maker added, never to "anyone with the link". A stolen invite alone isn't enough to download anything. Who can add and who can only look is enforced by iCloud too.
+- **What iCloud sees.** The Apple Accounts in the folder, how many files there are, roughly how big they are and when they change. The share is called "Hedgehog Bits", and the folder's name, file names and contents stay encrypted.
+- **Removing someone** stops them getting anything new, but they keep the key and whatever was already on their phone. **Start Fresh** copies everything into a new folder with a new key and deletes the old one, so anything added later is safe from them.
+- **A decoy vault never shows your family folders.**
+
 A copy outside the phone doesn't have the iPhone's passcode protection. Anyone holding it can try passwords against it on their own computers, at Argon2id speed. That is why a long password matters most if you sync or back up. [How to sync private files between iPhone and iPad]({{ site.baseurl }}{% post_url 2026-11-23-sync-private-files-between-iphone-and-ipad %}) covers sync in detail.
 
 ## What this protects against
@@ -85,6 +96,7 @@ We think it is important to be clear about these.
 - **No recovery.** If you forget the password, the vault cannot be opened, by you or by us.
 - **Lost phone, lost vault, unless you keep a copy.** Without sync, an iPhone backup that includes the vault, or an exported backup, erasing or losing the iPhone means losing the vault.
 - **Copies can be attacked offline.** A synced or backed-up copy can be tested against password guesses away from your iPhone. Choose a long password.
+- **People in a family folder can pass things on.** Anyone in the folder can save or show what they see, and someone removed keeps what was on their phone. Only invite people you trust.
 - **The cover is not encryption.** The games make the app look ordinary. Someone who knows about Hedgehog Bits knows a vault may be inside. Your protection comes from the encryption and a strong password. See [what a disguise can and cannot do]({{ site.baseurl }}{% post_url 2026-11-02-what-a-disguise-can-and-cannot-do %}).
 - **A compromised device.** No app can protect data on a phone that is already under someone else's control, for example through malware or a jailbreak.
 

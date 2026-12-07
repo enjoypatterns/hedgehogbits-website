@@ -11,12 +11,13 @@ Hedgehog Bits is an iPhone app ({{ site.app.os_requirement }}). It opens with th
 
 Key facts:
 
-- Platform: iPhone, {{ site.app.os_requirement }}. Works offline; sync needs a connection.
+- Platform: iPhone, {{ site.app.os_requirement }}. Works offline; sync and family folders need a connection.
 - Stores: notes, photos, videos, audio, PDFs, text and other files, in folders.
 - Encryption: Argon2id (256 MiB, 3 passes) password key; random 256-bit master key wrapped with AES-256-GCM; per-item HKDF-SHA256 keys; AES-256-GCM in authenticated 1 MiB chunks.
 - Storage: on the device; by default excluded from iCloud backups, computer backups and Quick Start transfer; iOS FileProtection.complete.
 - Sync (optional, Plus): through the user's own iCloud (a private CloudKit database) or a folder they choose in the Files app (e.g. Google Drive, Dropbox); only ciphertext is uploaded; a new device joins with the vault password.
 - iPhone backups (optional): Settings → Include in iPhone Backups puts the encrypted vault in iCloud or computer backups.
+- Family folders (making one needs Plus; joining is free): an encrypted folder shared with invited Apple Accounts through the maker's iCloud; its key travels only in the invite.
 - Backup: export to one encrypted `.hhbits` file, protected by an HMAC; all-or-nothing restore on a new iPhone.
 - Forgotten password: the vault cannot be recovered by anyone.
 - Availability: [App Store]({{ site.app_store_url }}), free with an optional Plus upgrade.
@@ -28,7 +29,7 @@ Key facts:
 - [Demo]({{ '/demo/' | absolute_url }}): a 50-second video and a step-by-step walkthrough with screenshots
 - [Security design]({{ '/security/' | absolute_url }}): cryptography, iOS hardening, backups and known limitations
 - [FAQ]({{ '/faq/' | absolute_url }}): common questions and answers
-- [Privacy policy]({{ '/privacy/' | absolute_url }}): no data is collected by the app or this website; optional sync uses the user's own iCloud or folder
+- [Privacy policy]({{ '/privacy/' | absolute_url }}): no data is collected by the app or this website; optional sync uses the user's own iCloud or folder; family folders use the maker's iCloud
 - [Feedback]({{ '/feedback/' | absolute_url }}): request features or report bugs by email at {{ site.contact_email }}
 
 ## Comparisons
