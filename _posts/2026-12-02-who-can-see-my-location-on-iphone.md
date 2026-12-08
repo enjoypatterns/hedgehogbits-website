@@ -51,7 +51,7 @@ Photos can carry a location too. Our free [photo metadata remover]({{ '/tools/ph
 
 ## Check everything at once with Safety Check
 
-**Safety Check** gathers all of this in one place. **Manage Sharing & Access** walks you through the people and apps you share with, including your location, and lets you stop each one. **Emergency Reset** stops sharing with all people and apps at once, for when you need to cut off access quickly ([Apple's guide](https://support.apple.com/guide/iphone/manage-information-sharing-with-safety-check-iph42f0b2d53/ios)).
+**Safety Check** gathers all of this in one place. **Manage Sharing & Access** walks you through the people and apps you share with, including your location, and lets you stop each one. **Emergency Reset** stops sharing with all people and apps at once, for when you need to cut off access quickly ([Apple's guide](https://support.apple.com/guide/iphone/manage-information-sharing-with-safety-check-iph42f0b2d53/ios)).{% include post-link.html slug="how-to-use-safety-check-on-iphone" prefix=" For a step-by-step walk-through, see " text="how to use Safety Check on iPhone" suffix="." %}
 
 ### Will they know?
 
