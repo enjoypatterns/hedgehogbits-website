@@ -8,7 +8,7 @@ layout: default
     <p class="post-meta muted">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
       {%- if page.last_modified_at %} &middot; updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif %}
-      {%- assign words = content | strip_html | number_of_words -%}
+      {%- assign words = content | strip_html | number_of_words %}
       &middot; {{ words | divided_by: 200 | plus: 1 }} min read
     </p>
     {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}

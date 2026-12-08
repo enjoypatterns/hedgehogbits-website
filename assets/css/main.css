@@ -95,6 +95,7 @@ p { margin: 0 0 1em; }
 .app-card > img { border-radius: 16px; border: 1px solid var(--border); flex: none; }
 .app-card > div { flex: 1 1 220px; }
 .app-card p { margin: 0; }
+.app-card .store-badge { align-self: center; }
 .app-card-title { font-weight: 600; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
@@ -196,6 +197,10 @@ pre code { background: none; padding: 0; }
 .post-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
 .post-list a.card { display: block; color: inherit; text-decoration: none; }
 .post-list a.card:hover { border-color: var(--primary); }
+/* Card lists inside prose pages (compare, tools): no list indent, no heading gap. */
+.prose .post-list { padding-left: 0; margin-bottom: 1.5em; }
+.prose .post-list li { margin-bottom: 0; }
+.prose .post-list h2, .prose .post-list h3 { margin-top: 0; }
 .post-list h2, .post-list h3 { margin-bottom: .3em; font-size: 1.25rem; }
 .post-list time { font-size: .875rem; color: var(--muted); }
 .post-list a.card.has-thumb { display: grid; grid-template-columns: 240px 1fr; gap: 20px; align-items: center; }
@@ -245,8 +250,9 @@ pre code { background: none; padding: 0; }
   .header-inner { gap: 4px 16px; }
   .nav { justify-content: space-between; margin: 0 -8px; width: calc(100% + 16px); }
   .nav a { min-height: 44px; display: flex; align-items: center; padding: 0 8px; }
-  .actions { flex-direction: column; align-items: stretch; }
-  .actions .button { width: 100%; }
+  /* Stack the badge and buttons at their natural width, so the fixed-size badge and a button line up. */
+  .actions { flex-direction: column; align-items: flex-start; }
+  .not-found .actions { align-items: center; }
   .phone { width: min(240px, 100%); aspect-ratio: 9 / 15; border-radius: 36px; padding: 32px 18px 20px; }
   .phone .hedgehog-art { margin: 10% 0 8%; }
   .footer-links { gap: 0 20px; }
