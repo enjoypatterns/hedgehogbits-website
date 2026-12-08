@@ -110,5 +110,6 @@ The password for an encrypted vault or backup can't rely on lockouts, because wh
 - [How Hedgehog Bits encrypts your files]({% post_url 2026-10-24-how-hedgehog-bits-encrypts-your-files %})
 {% include post-link.html slug="what-to-check-before-trusting-a-vault-app" text="What to check before trusting a vault app" prefix="- " %}
 - [See and remove the location in your photos]({{ '/tools/photo-metadata-remover/' | relative_url }})
+{% include post-link.html slug="what-is-a-passkey" text="What is a passkey? How passkeys work on iPhone" prefix="- " %}
 
 {% include app-card.html %}

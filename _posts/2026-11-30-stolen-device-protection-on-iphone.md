@@ -40,6 +40,8 @@ Some actions need Face ID or Touch ID, and the passcode won't do instead. They i
 
 Apple Pay is an exception: you can still pay with the passcode.
 
+{% include post-link.html slug="what-is-a-passkey" prefix="New to passkeys? See " text="what a passkey is and how it works on iPhone" suffix="." %}
+
 ### A security delay for the biggest changes
 
 Some changes need Face ID or Touch ID, then **an hour's wait**, then Face ID or Touch ID again. That hour gives you time to mark the phone as lost with Find My. They include:
