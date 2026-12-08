@@ -9,8 +9,8 @@ lead: >-
   Calculator vaults made the disguised vault popular. The idea is sound, but the
   disguise is now widely known, and the security behind it varies a great deal.
 permalink: /compare/calculator-vault-apps/
-last_reviewed: 2026-11-04
-last_modified_at: 2026-11-24
+last_reviewed: 2026-12-08
+last_modified_at: 2026-12-08
 ---
 
 *Last reviewed {{ page.last_reviewed | date: "%-d %B %Y" }}.*
@@ -31,7 +31,7 @@ Hedgehog Bits uses the same principle with a different cover: it opens as a set 
 | Encryption | Varies by app. Some encrypt files; others only put a PIN screen in front of them | Always: Argon2id and AES-256-GCM, documented publicly |
 | Accounts and cloud | Varies. Some require an account or offer cloud backup | No account and no servers of ours. Optional sync through your own iCloud or folder, encrypted first |
 | Ads and tracking | Common in free versions | None |
-| Extra features | Often break-in photos, decoy PINs, fake icons | Locks on leaving the app, blocks third-party keyboards, private camera |
+| Extra features | Often break-in photos, decoy PINs, fake icons | A decoy vault with its own password (Plus), locks when you leave or put the phone face down, removes location from photos, private camera, family folders |
 
 ## The question that matters most: is it encrypted?
 
@@ -49,7 +49,7 @@ Before trusting any vault, look for:
 
 ## Where calculator vaults may suit you better
 
-- **Decoy PINs and break-in photos.** Some calculator vaults offer these. Hedgehog Bits doesn't today.
+- **Break-in photos.** Some calculator vaults photograph whoever types a wrong PIN. Hedgehog Bits doesn't: a wrong answer simply opens the games, so there is no "wrong password" moment to react to. It does have a decoy vault, with Plus.
 - **Familiarity.** If you have used one for years and are happy with its encryption, there may be no reason to switch.
 
 ## Limits that apply to every disguised vault, including ours

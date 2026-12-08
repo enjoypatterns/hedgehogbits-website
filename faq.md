@@ -3,9 +3,10 @@ title: Frequently asked questions
 eyebrow: FAQ
 description: >-
   Answers about Hedgehog Bits: how the vault opens, where data is stored, what
-  happens if you forget your password, sync, backups, new iPhones and privacy.
+  happens if you forget your password, sync, family folders, removing location
+  from photos, the decoy vault, backups, new iPhones and privacy.
 permalink: /faq/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 faq:
   - q: "What is Hedgehog Bits?"
     a: "An iPhone app that keeps notes, photos, videos and files in an encrypted vault on your device. It opens like a set of ten brain games, and the vault opens only when you type your password where the app asks for your name."
@@ -17,6 +18,14 @@ faq:
     a: "No. There is no sign-up, no email address and no login. Everything works offline, except sync, which uses your own iCloud or a folder you choose, and family folders, which use iCloud."
   - q: "Can I sync my vault between devices?"
     a: "Yes, with Hedgehog Bits Plus. Sync is optional and off until you turn it on in Settings → Sync. It goes through your own iCloud or a folder you choose in the Files app, such as Google Drive or Dropbox, and only encrypted files leave your iPhone. On another iPhone or iPad, tap Join a Synced Vault… on the first screen and enter your password. [How to sync private files between iPhone and iPad](/blog/2026/11/sync-private-files-between-iphone-and-ipad/) explains it step by step."
+  - q: "Can I share photos with my family?"
+    a: "Yes, with a family folder. It sits in your vault and in theirs, and everything in it stays encrypted, so not even Apple can look inside. Invite someone by the email address or phone number of their Apple Account: the invite is a QR code or a code that works only for that account. You choose who can add and who can only look, and Start Fresh moves everything to a new folder if you remove someone. Making a family folder comes with Hedgehog Bits Plus; joining one is free. Only invite people you trust, because anyone who can see a photo can save it."
+  - q: "Can Hedgehog Bits remove the location from my photos?"
+    a: "Yes, for free. Turn on Remove Location & Details when you create the vault, or in Settings → Photos and Videos, and the photos and videos you add lose where and when they were taken and the camera used. For one already in the vault, touch and hold it and choose Remove Location & Details. It works for JPEG, HEIC, PNG and TIFF photos and MOV and MP4 videos, and the app tells you if a file still has its details."
+  - q: "Is there a decoy vault?"
+    a: "Yes, with Hedgehog Bits Plus. In Settings → Decoy Vault, set a second password. Typing it at \"Who is playing?\" opens a separate, ordinary vault, and nothing in it shows that another one exists."
+  - q: "What does Hedgehog Bits Plus add?"
+    a: "No limit on items (the free version holds up to 25 notes, photos, videos and files; folders don't count), the decoy vault, optional sync and making family folders. Buy it once, or yearly. Every security feature is free, and nothing you've stored is ever locked away: with or without Plus, you can open, export and back up everything."
   - q: "What happens if I lose my iPhone?"
     a: "If you use sync, your vault is still in your iCloud or your folder: install Hedgehog Bits on the new iPhone, tap Join a Synced Vault… and enter your password. You can also restore from an iPhone backup that included the vault, or from a backup file you exported. Without any of these, the vault is lost with the phone."
   - q: "Can you see my files?"
@@ -39,6 +48,8 @@ faq:
     a: "The vault locks immediately and the app switcher shows only the hedgehog. Anything in progress, such as an import or save, is cancelled safely."
   - q: "Why do photos still appear in Recently Deleted?"
     a: "When you remove originals from Photos after importing, iOS keeps them in the Recently Deleted album for up to 30 days. Empty that album to remove them fully."
+  - q: "Why weren't some originals removed from Photos?"
+    a: "If you let Hedgehog Bits see only some of your photos, it can't remove the ones outside that selection, and with photo access off it can't remove any. The app says so and offers to open Settings, where Full Access lets it remove them next time. Photos synced from a computer can't be deleted by any app. Either way, the vault already has its encrypted copies, so you can delete the originals in Photos yourself."
   - q: "Which devices are supported?"
     a: "iPhone with iOS 26 or later."
 ---

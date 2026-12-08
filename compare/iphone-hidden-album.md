@@ -9,8 +9,8 @@ lead: >-
   Apple's Hidden album is built in, free and convenient. It is designed to keep photos
   out of sight, which is different from keeping them encrypted under a key only you hold.
 permalink: /compare/iphone-hidden-album/
-last_reviewed: 2026-11-24
-last_modified_at: 2026-11-24
+last_reviewed: 2026-12-08
+last_modified_at: 2026-12-08
 ---
 
 *Last reviewed {{ page.last_reviewed | date: "%-d %B %Y" }}.*
@@ -54,6 +54,8 @@ For a lot of people, that is enough. It stops a photo from appearing while you s
 - Files are encrypted by the app itself, and only encrypted copies leave the iPhone: when you turn on sync or iPhone backups, or export a backup.
 - It holds documents and notes, not only photos.
 - It doesn't look like a vault. To someone else, it opens as ten small games.
+- It can remove the location, date and camera details from the photos and videos you add, so one you export later doesn't give them away.
+- Family folders let you share with people you trust, still encrypted by the app, so not even Apple can look inside.
 
 ## The trade-offs
 

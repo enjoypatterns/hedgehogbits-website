@@ -12,7 +12,10 @@ Hedgehog Bits is an iPhone app ({{ site.app.os_requirement }}). It opens with th
 Key facts:
 
 - Platform: iPhone, {{ site.app.os_requirement }}. Works offline; sync and family folders need a connection.
-- Stores: notes, photos, videos, audio, PDFs, text and other files, in folders.
+- Stores: notes, photos, videos, audio, PDFs, text and other files, in folders. Includes a document scanner (scans become one PDF), a private camera and search by name.
+- Remove Location & Details (free, optional): photos and videos added lose location, dates and camera details; also per item from the long-press menu.
+- Decoy vault (Plus): a second password opens a separate, ordinary vault that doesn't reveal the real one.
+- Locking: locks when the app leaves the screen and when the iPhone is put face down on a table.
 - Encryption: Argon2id (256 MiB, 3 passes) password key; random 256-bit master key wrapped with AES-256-GCM; per-item HKDF-SHA256 keys; AES-256-GCM in authenticated 1 MiB chunks.
 - Storage: on the device; by default excluded from iCloud backups, computer backups and Quick Start transfer; iOS FileProtection.complete.
 - Sync (optional, Plus): through the user's own iCloud (a private CloudKit database) or a folder they choose in the Files app (e.g. Google Drive, Dropbox); only ciphertext is uploaded; a new device joins with the vault password.

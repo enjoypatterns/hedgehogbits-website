@@ -6,8 +6,9 @@ tagline: A private, encrypted vault for iPhone
 description: >-
   Hedgehog Bits is an encrypted vault for iPhone that looks like a collection of
   quick brain games. Notes, photos, videos and files are encrypted on the device
-  with Argon2id and AES-256-GCM. No accounts, no servers of ours, and optional,
-  safe sync through your own iCloud or a folder you choose.
+  with Argon2id and AES-256-GCM. No accounts, no servers of ours, optional,
+  safe sync through your own iCloud or a folder you choose, and private family
+  folders to share with people you trust.
 lang: en
 
 # Set these when you know the final address.
@@ -41,7 +42,7 @@ app:
   os_requirement: iOS 26 or later
   category: Utilities
   price: "0"
-  version: "1.0"
+  version: "1.2"
 
 markdown: kramdown
 kramdown:

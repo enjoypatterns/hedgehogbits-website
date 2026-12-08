@@ -9,8 +9,8 @@ lead: >-
   Many popular vault apps offer an account and cloud backup. That is genuinely useful.
   It is also a different model of ownership from a vault that keeps copies only where you put them.
 permalink: /compare/cloud-photo-vaults/
-last_reviewed: 2026-11-24
-last_modified_at: 2026-11-24
+last_reviewed: 2026-12-08
+last_modified_at: 2026-12-08
 ---
 
 *Last reviewed {{ page.last_reviewed | date: "%-d %B %Y" }}.*
@@ -31,6 +31,7 @@ Both can be well built. The difference is about who holds what, and what you dep
 | Where copies live | Your phone and the developer's servers | Your phone, plus your own iCloud, folder or backups if you choose |
 | New phone | Sign in and restore | Join the synced vault with your password, or restore a backup |
 | If the phone is lost | Restore from the cloud | Join from your synced copy or restore a backup, if you keep one |
+| Sharing with others | Varies | Family folders, shared through iCloud and encrypted by the app (making one needs Plus; joining is free) |
 | Depends on the company | For backup, restore and sometimes access | Not after installation; sync depends only on your own storage |
 | Information the service can see | Varies: account details, usage, file sizes, payment data | None. We run no servers for the app |
 | Pricing | Often a subscription for cloud features | See the App Store listing |

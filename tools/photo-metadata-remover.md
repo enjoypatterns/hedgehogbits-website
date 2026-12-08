@@ -71,6 +71,8 @@ On iPhone, go to **Settings → Privacy & Security → Location Services → Cam
 
 To share a single photo without its location, select it in Photos, tap **Share**, tap **Options** at the top of the share sheet, and turn off **Location**. To change or remove the location saved with a photo in your library, open the photo, swipe up, and tap **Adjust** next to the map.
 
+Keeping private photos in [Hedgehog Bits]({{ '/features/' | relative_url }}#remove-location-and-details)? Turn on **Remove Location & Details** and the photos and videos you add lose their location, date and camera details on your iPhone. It's free.
+
 ## Questions
 
 <div class="faq">

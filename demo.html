@@ -8,7 +8,7 @@ lead: >-
   Fifty seconds of the real app. Someone types a name and gets the games. The owner types
   their password in the same field and gets the vault.
 permalink: /demo/
-last_modified_at: 2026-11-06
+last_modified_at: 2026-12-08
 video:
   name: "Hedgehog Bits: a walkthrough of the private iPhone vault"
   file: demo-light.mp4
@@ -96,6 +96,7 @@ layout: default
   <ul>
     <li><strong>The encryption itself.</strong> Your password is turned into a key with Argon2id, and each item is encrypted with AES-256-GCM. The <a href="{{ '/security/' | relative_url }}">security design</a> page explains how.</li>
     <li><strong>Backups.</strong> You can export the vault as one encrypted file and restore it on a new iPhone. See <a href="{{ site.baseurl }}{% post_url 2026-10-28-moving-your-vault-to-a-new-iphone %}">moving your vault to a new iPhone</a>.</li>
+    <li><strong>Everything else.</strong> The video sticks to the basics. Optional sync, the decoy vault, family folders, Remove Location &amp; Details, search and the document scanner are on the <a href="{{ '/features/' | relative_url }}">features</a> page.</li>
     <li><strong>The limits of a disguise.</strong> The games help against a passing glance. They are not what protects your data. <a href="{{ site.baseurl }}{% post_url 2026-11-02-what-a-disguise-can-and-cannot-do %}">What a disguise can and cannot do</a> covers this.</li>
   </ul>
   <p>More detail is on the <a href="{{ '/features/' | relative_url }}">features</a> page and in the <a href="{{ '/faq/' | relative_url }}">FAQ</a>.</p>

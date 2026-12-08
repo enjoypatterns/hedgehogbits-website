@@ -7,7 +7,7 @@ lead: >-
   A focused set of tools for keeping private things private. Everything below works
   on your iPhone without an account, and everything except sync and family folders works offline.
 permalink: /features/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 ## Opening the vault
@@ -24,7 +24,7 @@ Hedgehog Bits opens with a line-art hedgehog and one question: **"Who is playing
 | Item | Details |
 |---|---|
 | **Notes** | Write and edit notes inside the vault. Each save is encrypted before it reaches storage. |
-| **Photos** | Import from your photo library. After the whole batch is encrypted and saved, the app can offer to remove the originals from Photos. |
+| **Photos** | Import from your photo library. After the whole batch is encrypted and saved, the app can offer to remove the originals from Photos. If some can't be removed, for example because the app may only see the photos you selected, it tells you why. |
 | **Videos and audio** | Play them inside the vault. They are decrypted piece by piece as they play, so a full plain copy is never written to disk. |
 | **Camera** | Take photos and videos that go straight into the vault without being saved to your photo library. |
 | **Scanned documents** | Scan passports, cards and contracts with the iPhone's document scanner. The pages become one PDF, built in memory and never put in your photo library. |
@@ -35,9 +35,10 @@ Hedgehog Bits opens with a line-art hedgehog and one question: **"Who is playing
 
 Photos and videos usually record where and when they were taken, and with which camera.
 
-- Turn on **Remove Location & Details** when you create the vault, or later in Settings, and the photos and videos you add lose those details. A photo you export later doesn't give them away.
+- Turn on **Remove Location & Details** when you create the vault, or later in **Settings → Photos and Videos**, and the photos and videos you add lose those details, including ones you take with the in-app camera. A photo you export later doesn't give them away.
 - Already in the vault? Touch and hold a photo or video and choose **Remove Location & Details**.
 - Photos keep their full size, and Portrait depth and HDR are kept whenever they can be. It works for JPEG, HEIC, PNG and TIFF photos and MOV and MP4 videos. Other kinds of files are kept as they are, and the app tells you if one still has its details.
+- It's free, with or without Plus.
 
 ## Finding and organising
 
@@ -129,6 +130,7 @@ Read more in [Moving your vault to a new iPhone]({{ site.baseurl }}{% post_url 2
 - **Appearance.** Light, dark, or follow the iPhone's setting. The games side has the same choice.
 - **Change password.** Only the key that protects your files is re-encrypted, so this is quick even for large vaults.
 - **Lock when placed face down.** On by default.
+- **Remove Location & Details.** Under Photos and Videos: on or off for the photos and videos you add.
 - **Decoy vault.** Set it up, change its password or remove it.
 - **Sync.** Off, iCloud or a folder you choose (Plus).
 - **Include in iPhone Backups.** Off by default.
@@ -164,6 +166,8 @@ The cover is a set of ten complete games with personal bests, styled to look cal
       <li>Up to 25 notes, photos, videos and files (folders don't count)</li>
       <li>Camera, document scanner and imports</li>
       <li>Search, sort, list view and select</li>
+      <li>Remove Location &amp; Details</li>
+      <li>Join family folders others share with you</li>
       <li>Encrypted backups and restore</li>
       <li>Flip-to-lock and every security feature</li>
     </ul>

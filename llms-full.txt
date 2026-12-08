@@ -43,13 +43,19 @@ A 50-second silent video of the app and a step-by-step walkthrough with screensh
 ## Features
 
 - Notes: written and edited inside the vault, encrypted on every save.
-- Photos: import from the photo library; after the batch is encrypted and saved, the app can offer to remove the originals from Photos.
+- Photos: import from the photo library; after the batch is encrypted and saved, the app can offer to remove the originals from Photos. If some can't be removed (limited or no photo access, or photos synced from a computer), it says why and, where more access would help, offers to open Settings.
 - Remove Location & Details (optional, free): photos and videos added lose location, dates and camera details; also per item from the long-press menu. Portrait depth and HDR are kept when they can be.
 - Videos and audio: played inside the vault, decrypted piece by piece as they stream.
 - Camera: capture photos and videos directly into the vault, bypassing the photo library.
+- Document scanner: scan passports, cards and contracts; pages become one PDF built in memory, never put in the photo library.
 - Documents: PDFs, text and other files from the Files app, viewed in the app or via Quick Look.
 - Folders: nested folders, moving items, drag and drop within the app only.
-- Settings: change password (re-wraps the master key only), sync, include in iPhone backups, storage usage, export backup, erase vault (optionally with the synced copy), feedback.
+- Search, sort and select: search by name across the vault or a folder (in memory; nothing goes to Spotlight); grid or list view; sort by name, date, size or kind; select several items to move, export or delete.
+- Locking: the vault locks when the app leaves the foreground and when the iPhone is put face down, flat and still, on a table (can be turned off).
+- Decoy vault (Plus): Settings → Decoy Vault sets a second password that opens a separate vault; every password takes the same time to check; the decoy shows no sign of another vault; a decoy keeps working if Plus ends.
+- Family folders (making one needs Plus; joining is free): invite by Apple Account email or phone number with a QR code or a code that works only for that account; members can add or be view-only; members change only what they added; Download Photos and Videos can be turned off to keep small previews; Start Fresh moves everything to a new folder; what others add doesn't count toward the free limit.
+- Free and Plus: free holds up to 25 notes, photos, videos and files (folders don't count) with every security feature, the scanner, search, Remove Location & Details and backups; Plus (one-time or yearly) removes the limit and adds the decoy vault, sync and making family folders. Stored items always stay openable and exportable.
+- Settings: appearance, change password (re-wraps the master key only), lock when placed face down, Remove Location & Details, decoy vault, sync, include in iPhone backups, storage usage, export backup, erase vault (optionally with the synced copy), feedback.
 
 ## Games
 
