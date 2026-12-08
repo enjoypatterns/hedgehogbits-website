@@ -67,7 +67,7 @@ If you reply, or sign in to the sender's website, they know it's you. Mail Priva
 
 ## Hide My Email
 
-If you'd rather a company didn't have your real address at all, iCloud+ includes **Hide My Email**. Go to **Settings**, tap your name, then **iCloud → Hide My Email → Create New Address**. Mail sent to the new address is forwarded to your inbox. If it starts getting spam, tap the address, then **Deactivate Email Address**, and it stops forwarding ([Apple's guide](https://support.apple.com/guide/iphone/create-and-manage-hide-my-email-addresses-iphcb02e76f7/ios)).
+If you'd rather a company didn't have your real address at all, iCloud+ includes **Hide My Email**. Go to **Settings**, tap your name, then **iCloud → Hide My Email → Create New Address**. Mail sent to the new address is forwarded to your inbox. If it starts getting spam, tap the address, then **Deactivate Email Address**, and it stops forwarding ([Apple's guide](https://support.apple.com/guide/iphone/create-and-manage-hide-my-email-addresses-iphcb02e76f7/ios)).{% include post-link.html slug="what-is-hide-my-email" prefix=" More on " text="how Hide My Email works and its limits" suffix="." %}
 
 ## Related
 
