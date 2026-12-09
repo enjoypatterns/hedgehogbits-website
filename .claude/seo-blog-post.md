@@ -45,7 +45,12 @@ the skill's general guidance.
 - **Scheduling and deploy:**
   - A future-dated post is published by the daily GitHub Actions build (06:15 UTC).
   - **Pushing to `main` deploys the site.** Commit and push only when the user asks.
-  - Default date: the day after the latest post in `_posts/`.
+  - Default date: **two days** after the latest post in `_posts/`. Posts go out every second day
+    (changed from daily on 9 December 2026), so keep a two-day gap between scheduled posts.
+  - The daily build often runs hours after 06:15 UTC (GitHub delays scheduled runs), so a post
+    can appear later in the day. Any push publishes it straight away.
+  - Redating a scheduled post renames its file: update any `post_url` that names the old date
+    (`post-link` includes use the slug and need no change). The URL only changes if the month does.
 - **Build and preview:**
   - Ports 4000 and 4001 are used by the user's own containers. Use 4010, built and then served
     statically. Check it with `lsof -i :4010` first: an old preview server may still hold it, in which

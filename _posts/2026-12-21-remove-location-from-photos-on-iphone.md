@@ -74,5 +74,5 @@ Apps you've let into your photo library are a separate question: see [which iPho
 
 - [Who can see my location on iPhone? How to check]({{ site.baseurl }}{% post_url 2026-12-02-who-can-see-my-location-on-iphone %})
 - [Which iPhone apps can see your photos and location?]({{ site.baseurl }}{% post_url 2026-11-29-which-iphone-apps-can-see-your-photos %})
-- [Are deleted photos really gone on iPhone?]({{ site.baseurl }}{% post_url 2026-12-10-are-deleted-photos-really-gone %})
+- [Are deleted photos really gone on iPhone?]({{ site.baseurl }}{% post_url 2026-12-11-are-deleted-photos-really-gone %})
 - [See and remove the location in your photos]({{ '/tools/photo-metadata-remover/' | relative_url }})
