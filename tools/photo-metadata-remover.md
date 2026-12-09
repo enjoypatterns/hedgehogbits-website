@@ -86,6 +86,7 @@ Keeping private photos in [Hedgehog Bits]({{ '/features/' | relative_url }}#remo
 
 ## Related
 
+{% include post-link.html slug="remove-location-from-photos-on-iphone" text="How to remove location from a photo on iPhone" prefix="- " %}
 {% include post-link.html slug="where-hidden-photos-on-iphone-actually-go" text="Where hidden photos on iPhone actually go" prefix="- " %}
 {% include post-link.html slug="private-files-on-a-shared-phone" text="Keeping private files private on a shared phone" prefix="- " %}
 - [Blur faces and number plates in a photo]({{ '/tools/photo-blur/' | relative_url }})

@@ -11,6 +11,9 @@ the skill's general guidance.
   backups (off by default). Never say the vault is offline-only, never synced or never in backups.
   Call it "optional, safe sync"; "military-grade" only next to "AES-256". The site was updated for
   this on 24 November 2026; the launch post keeps its original story under an update note.
+  Since 1.2 (December 2026): **family folders** (making one needs Plus, joining is free; an encrypted
+  folder shared through the maker's iCloud) and **Remove Location & Details** (free; photos and videos
+  added lose location, date and camera details; also per item by touch and hold). Facts: `features.md`.
   The sync post is `2026-11-23-sync-private-files-between-iphone-and-ipad.md`; its URL is hard-coded
   in the app (`SyncSettings.articleURL`), so never rename or redate it without changing the app. Product facts:
   `features.md`, `security.md`, the post `2026-10-24-how-hedgehog-bits-encrypts-your-files.md`.
@@ -45,7 +48,8 @@ the skill's general guidance.
   - Default date: the day after the latest post in `_posts/`.
 - **Build and preview:**
   - Ports 4000 and 4001 are used by the user's own containers. Use 4010, built and then served
-    statically. `jekyll serve` rewrites the URL to 0.0.0.0, which breaks the CSP script URLs.
+    statically. Check it with `lsof -i :4010` first: an old preview server may still hold it, in which
+    case use 4011. `jekyll serve` rewrites the URL to 0.0.0.0, which breaks the CSP script URLs.
   - Build into a scratch folder:
     ```sh
     printf 'url: "http://localhost:4010"\nfuture: true\n' > _dev_tmp.yml
@@ -84,6 +88,12 @@ the skill's general guidance.
 - **Product:** mention Hedgehog Bits only where it genuinely helps the reader. The layout adds an
   app card to every post.
 - **Sources:** primary sources, linked inline. Apple Support pages for iPhone behaviour.
+  - Apple's iPhone User Guide has a page per iOS version (`.../iph0edb9c18f/26.0/ios/26.0`). Menus
+    can differ between versions (iOS 27 moved Photos' Adjust Location under Adjust Info), so check
+    the current and previous versions and name both when they differ.
+  - Apple's pages are long: fetch with `curl` and read the article text, not the table of contents.
+  - When Apple's guides disagree or are silent, the QA simulators (`Scripts/qa/run.sh` in the app
+    repo) can confirm what a system screen shows, with a temporary UI test that isn't committed.
 
 ## Visual style
 - **Palette:**

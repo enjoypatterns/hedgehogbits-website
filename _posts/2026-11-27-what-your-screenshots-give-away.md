@@ -42,7 +42,7 @@ When you take a screenshot in Safari, you can choose **Full Page**. That saves t
 
 ## What's in the file itself
 
-A screenshot doesn't come from the camera, so it usually has no GPS location, unlike a photo. It does keep the date and time it was taken. To see exactly what an image file contains, open it in our [photo metadata remover]({{ '/tools/photo-metadata-remover/' | relative_url }}).
+A screenshot doesn't come from the camera, so it usually has no GPS location, unlike a photo. It does keep the date and time it was taken. To see exactly what an image file contains, open it in our [photo metadata remover]({{ '/tools/photo-metadata-remover/' | relative_url }}).{% include post-link.html slug="remove-location-from-photos-on-iphone" prefix=" For photos, see " text="how to remove location from a photo on iPhone" suffix="." %}
 
 If you crop or mark up a screenshot in the Photos app, your library keeps the original. Anyone who can open your Photos library can tap **Revert** to bring back what you covered. That matters on a phone other people use: see [keeping private files private on a shared phone]({{ site.baseurl }}{% post_url 2026-11-16-private-files-on-a-shared-phone %}).
 

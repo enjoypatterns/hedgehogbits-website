@@ -47,7 +47,7 @@ For adults, joining a family group doesn't share your location by itself: each m
 
 Some social, family-safety and maps apps have their own location sharing. **Settings → Privacy & Security → Location Services** shows which apps can use your location, but not who they share it with, so check each app's own settings too.
 
-Photos can carry a location too. Our free [photo metadata remover]({{ '/tools/photo-metadata-remover/' | relative_url }}) shows what a photo gives away before you send it.
+Photos can carry a location too. Our free [photo metadata remover]({{ '/tools/photo-metadata-remover/' | relative_url }}) shows what a photo gives away before you send it.{% include post-link.html slug="remove-location-from-photos-on-iphone" prefix=" To take the location out on your iPhone, see " text="how to remove location from a photo" suffix="." %}
 
 ## Check everything at once with Safety Check
 
