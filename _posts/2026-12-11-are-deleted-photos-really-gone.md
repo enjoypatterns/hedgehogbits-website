@@ -51,7 +51,7 @@ A photo you sent in Messages is part of that conversation, not your library. Del
 
 ### In shared albums
 
-If you added the photo to a shared album, delete it from the album as well. Apple says anything you delete there is removed "on all your devices and the devices of all participants" ([Apple's guide](https://support.apple.com/guide/iphone/contribute-to-a-shared-album-iph10caf6f49/ios)). A copy someone has already saved to their own library is no longer part of the album, so it stays with them.
+If you added the photo to a shared album, delete it from the album as well. Apple says anything you delete there is removed "on all your devices and the devices of all participants" ([Apple's guide](https://support.apple.com/guide/iphone/contribute-to-a-shared-album-iph10caf6f49/ios)). A copy someone has already saved to their own library is no longer part of the album, so it stays with them.{% include post-link.html slug="how-to-share-photos-privately-on-iphone" prefix=" More on " text="who can save and delete photos you share" suffix="." %}
 
 ### In other apps
 

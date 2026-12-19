@@ -46,7 +46,7 @@ Deleting a photo moves it to **Recently Deleted**, where it stays for about 30 d
 
 ## Shared albums and Shared Library are separate
 
-Photos in a shared album or an iCloud Shared Photo Library are visible to the people you share with. Hiding a photo in your own view doesn't change what others can see in a shared space. Check where a photo lives before assuming it is private.
+Photos in a shared album or an iCloud Shared Photo Library are visible to the people you share with. Hiding a photo in your own view doesn't change what others can see in a shared space. Check where a photo lives before assuming it is private.{% include post-link.html slug="how-to-share-photos-privately-on-iphone" prefix=" To choose between the two, see " text="how to share photos privately with family" suffix="." %}
 
 {% include post-link.html slug="which-iphone-apps-can-see-your-photos" prefix="Other apps on your phone are a separate question: see " text="which iPhone apps can see your photos" suffix="." %}
 
