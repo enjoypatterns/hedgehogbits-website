@@ -39,6 +39,8 @@ Sometimes you have to send a scan to a landlord, an employer or a doctor. From t
 
 The receiving app, and the person you send it to, will then have their own copy. Share only what's needed, and prefer secure channels where you can.
 
+For a medical appointment, you may want notes to go with the paperwork. Patterns, our private journal app, has a guide to [keeping a symptom diary for your doctor](https://enjoypatterns.com/blog/2026/11/symptom-diary-for-doctor/).
+
 {% include post-link.html slug="what-your-screenshots-give-away" prefix="If you send a screenshot instead, check it first: see " text="what your screenshots give away" suffix="." %}
 
 ## Notes are documents too

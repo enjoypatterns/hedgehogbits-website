@@ -63,6 +63,10 @@ A lock protects one app on one phone. Anything you've saved from it somewhere el
 
 Hiding keeps an app off the Home Screen and out of search, which suits a casual glance. But someone who knows your passcode and where to look can open the Hidden folder or check the list in Settings. If the person you're worried about is close to you, [keeping private files private on a shared phone]({{ site.baseurl }}{% post_url 2026-11-16-private-files-on-a-shared-phone %}) covers what helps.
 
+### It doesn't help you use an app less
+
+If the person you want to keep out is you, your own face still opens the app. That takes a different kind of lock. Our other app, Nousoma (coming soon), is an [app blocker for iPhone](https://nousoma.app/app-blocker/) that asks for a short task before a distracting app opens.
+
 ## When you need more than a lock
 
 For photos and documents that must stay private even from someone who knows your passcode, keep them somewhere with its own password. Hedgehog Bits, for example, doesn't open with the device passcode, and your files are encrypted with keys that only your own password unlocks. It looks like a set of brain games, too, which has its own [strengths and limits]({{ site.baseurl }}{% post_url 2026-11-02-what-a-disguise-can-and-cannot-do %}).
