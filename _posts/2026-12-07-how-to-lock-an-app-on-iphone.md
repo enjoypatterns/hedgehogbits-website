@@ -44,7 +44,7 @@ Only apps you downloaded from the App Store can be hidden. Apps that came with t
 ### Where hidden apps still show
 
 - **Settings → Apps → Hidden Apps** lists them.
-- **Family Sharing:** for a teenager in a family group, a parent can still see in Screen Time that the app was downloaded and how long it's used. Children under 13 can't lock or hide apps (the ages vary by country).
+- **Family Sharing:** for a teenager in a family group, a parent can still see in Screen Time that the app was downloaded and how long it's used.{% include post-link.html slug="what-can-family-sharing-see" prefix=" More on " text="what Family Sharing can see" suffix="." %} Children under 13 can't lock or hide apps (the ages vary by country).
 - **Your other devices:** locking and hiding apply only to the iPhone where you set them. They don't sync with iCloud, so the same app on your iPad or Mac is unaffected.
 
 ## What it doesn't do

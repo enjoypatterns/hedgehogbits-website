@@ -41,7 +41,7 @@ Sharing your location in a conversation uses the same system, and it can be set 
 
 ### Family Sharing
 
-For adults, joining a family group doesn't share your location by itself: each member chooses. The organiser who sets up location sharing shares theirs automatically. To check, go to **Settings → Family → Location Sharing** ([Apple's guide](https://support.apple.com/guide/iphone/share-locations-family-locate-lost-devices-iph6231f621a/ios)).
+For adults, joining a family group doesn't share your location by itself: each member chooses. The organiser who sets up location sharing shares theirs automatically. To check, go to **Settings → Family → Location Sharing** ([Apple's guide](https://support.apple.com/guide/iphone/share-locations-family-locate-lost-devices-iph6231f621a/ios)).{% include post-link.html slug="what-can-family-sharing-see" prefix=" For everything else a family group shows, see " text="what Family Sharing can see" suffix="." %}
 
 ### Other apps
 
