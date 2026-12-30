@@ -37,7 +37,7 @@ None of these are bad places in themselves, but they are designed for convenienc
 
 Sometimes you have to send a scan to a landlord, an employer or a doctor. From the vault, you can share a file to another app. To do that, Hedgehog Bits creates a temporary decrypted copy and deletes it when you close the preview and whenever the vault locks.
 
-The receiving app, and the person you send it to, will then have their own copy. Share only what's needed, and prefer secure channels where you can.
+The receiving app, and the person you send it to, will then have their own copy. Share only what's needed, and prefer secure channels where you can.{% include post-link.html slug="password-protect-pdf-on-iphone" prefix=" If it's a PDF, you can also " text="put a password on the copy you send" suffix="." %}
 
 For a medical appointment, you may want notes to go with the paperwork. Patterns, our private journal app, has a guide to [keeping a symptom diary for your doctor](https://enjoypatterns.com/blog/2026/11/symptom-diary-for-doctor/).
 

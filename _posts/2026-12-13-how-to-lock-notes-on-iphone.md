@@ -69,7 +69,7 @@ According to Apple, you can only lock notes stored on your iPhone or in iCloud. 
 - notes that sync with an email account such as Gmail or Yahoo;
 - notes you've shared with someone.
 
-So a scanned passport saved as a PDF in a note can't be locked there.
+So a scanned passport saved as a PDF in a note can't be locked there.{% include post-link.html slug="password-protect-pdf-on-iphone" prefix=" You can " text="password protect the PDF itself" suffix=" instead, in Apple's Preview app." %}
 
 ## When you need more than a locked note
 
