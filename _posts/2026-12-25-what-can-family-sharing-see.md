@@ -32,7 +32,7 @@ Family Sharing doesn't give anyone your messages, photos, notes or files. The re
 
 ## What Family Sharing doesn't share
 
-Each person keeps their own Apple Account. Even on a shared iCloud+ plan, Apple says "your photos, documents and other information stay private" ([Apple Support](https://support.apple.com/en-gb/108783)). The others can see how much of the storage each person uses, but not what's in it ([Apple's Personal Safety guide](https://support.apple.com/en-gb/guide/personal-safety/ips75b3b794f/web)).
+Each person keeps their own Apple Account. Even on a shared iCloud+ plan, Apple says "your photos, documents and other information stay private" ([Apple Support](https://support.apple.com/en-gb/108783)). The others can see how much of the storage each person uses, but not what's in it ([Apple's Personal Safety guide](https://support.apple.com/en-gb/guide/personal-safety/ips75b3b794f/web)).{% include post-link.html slug="what-is-a-legacy-contact-on-iphone" prefix=" Being in the group won't give them access after you die, either: that takes a " text="Legacy Contact" suffix="." %}
 
 Even for children, a parent "can't read your messages or listen to your conversations" ([Apple Support](https://support.apple.com/en-gb/119854)).
 

@@ -27,7 +27,7 @@ That lock depends on your device passcode. Anyone who knows the passcode can ope
 
 ## They sync with iCloud Photos
 
-If iCloud Photos is turned on, a photo you hide on your iPhone is hidden on every device signed in to the same Apple Account: an iPad, a Mac, or a family computer you share.
+If iCloud Photos is turned on, a photo you hide on your iPhone is hidden on every device signed in to the same Apple Account: an iPad, a Mac, or a family computer you share.{% include post-link.html slug="what-is-a-legacy-contact-on-iphone" prefix=" It may also reach the person you choose to have your data after you die: see " text="what a Legacy Contact gets" suffix="." %}
 
 How well they are protected in iCloud depends on a setting:
 

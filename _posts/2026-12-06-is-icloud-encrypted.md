@@ -51,7 +51,7 @@ Some things don't change:
 
 ### What it costs you
 
-- **No help from Apple if you get locked out.** As [Apple's guide](https://support.apple.com/en-us/108756) puts it, it "doesn't have the encryption keys needed to help you recover your end-to-end encrypted data." Before you can turn it on, you have to set up a *recovery contact* (someone you trust with an Apple device) or a *recovery key* (a 28-character code you keep safe).
+- **No help from Apple if you get locked out.** As [Apple's guide](https://support.apple.com/en-us/108756) puts it, it "doesn't have the encryption keys needed to help you recover your end-to-end encrypted data." Before you can turn it on, you have to set up a *recovery contact* (someone you trust with an Apple device) or a *recovery key* (a 28-character code you keep safe).{% include post-link.html slug="what-is-a-legacy-contact-on-iphone" prefix=" A recovery contact isn't the same as a " text="Legacy Contact" suffix=", who can ask for your data after you die." %}
 - **No iCloud.com by default.** Web access to your data is switched off. If you turn it back on, you approve temporary access from one of your trusted devices.
 - **Every device must be up to date.** Each one signed in to your account needs at least iOS 16.2, macOS 13.1 or the equivalent, and you can only sign in on devices that meet that.
 
