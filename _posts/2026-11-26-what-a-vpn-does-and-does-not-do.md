@@ -40,7 +40,7 @@ Everything you do online passes through whoever provides your connection: your h
 
 - **Hides which websites you visit from the network you're on:** your home internet provider, your mobile network, or whoever runs the Wi-Fi in a hotel, café, airport or office. They can still see that you're using a VPN, roughly how much you send and receive, and when.
 - **Hides your address and location from websites.** Every connection to the internet has an address (an *IP address*), which usually reveals roughly which town you're in and which provider you use. Websites see the VPN's address instead, which can be in another city or another country.
-- **Protects the odd unsecured connection on public Wi-Fi.** Most websites and apps already encrypt what you send, so the risk is smaller than it used to be. A VPN covers the occasional app or website that doesn't.
+- **Protects the odd unsecured connection on public Wi-Fi.** Most websites and apps already encrypt what you send, so the risk is smaller than it used to be. A VPN covers the occasional app or website that doesn't.{% include post-link.html slug="is-it-safe-to-charge-iphone-at-a-public-usb-port" prefix=" It makes no difference to the charging socket: for that, see " text="is it safe to use a public USB port?" suffix="" %}
 - **Can get you past some network blocks.** If a school, workplace or hotel network blocks certain websites, a VPN often gets around it. Check the rules first: going around a block at work or school can break their policies.
 
 ## What a VPN doesn't do

@@ -25,6 +25,7 @@ Travel puts your phone at more risk than usual. It can be lost in a taxi, stolen
 1. **Back up your iPhone** in the usual way, so a lost phone isn't a lost life.
 2. **Export your vault** with **Settings → Export Backup…**, and keep the file at home on a Mac or USB drive. Unless you use sync or have turned on **Include in iPhone Backups**, this is the only copy that will survive if the phone is lost.
 3. **Decide what you need on the trip.** Usually that is a copy of your passport, insurance details and booking documents. The rest can stay at home.
+{% include post-link.html slug="is-it-safe-to-charge-iphone-at-a-public-usb-port" prefix="4. **Pack your own plug and cable.** See " text="is it safe to charge your iPhone at a public USB port?" suffix="" %}
 
 ## Option A: travel with a smaller vault
 
