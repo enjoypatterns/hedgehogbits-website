@@ -100,7 +100,7 @@ It's different from a VPN in a few ways. It covers Safari, plus some other traff
 
 ## A VPN from work
 
-A VPN from your employer or school does a different job: it connects your device to their private network so you can reach their internal systems. While it's on, your traffic can pass through their network, so they may be able to see where you go. Switch it off when you don't need it.
+A VPN from your employer or school does a different job: it connects your device to their private network so you can reach their internal systems. While it's on, your traffic can pass through their network, so they may be able to see where you go. Switch it off when you don't need it.{% include post-link.html slug="can-my-employer-see-my-iphone" prefix=" If work manages your phone as well, see " text="what your employer can and can't see" suffix="." %}
 
 ## Related
 

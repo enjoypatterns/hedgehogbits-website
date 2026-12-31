@@ -68,7 +68,7 @@ Even without signing in, a website can see which of its pages you look at and wh
 
 ### Your internet provider, school or workplace can still see where you go
 
-Your visits still travel through your home internet provider, your mobile network, or the Wi-Fi you are using. At work or school, that network may be monitored. A private window doesn't hide your visits from any of them.
+Your visits still travel through your home internet provider, your mobile network, or the Wi-Fi you are using. At work or school, that network may be monitored. A private window doesn't hide your visits from any of them.{% include post-link.html slug="can-my-employer-see-my-iphone" prefix=" For the phone itself, see " text="can my employer see my iPhone?" suffix="" %}
 
 ### Websites can still see roughly where you are
 
