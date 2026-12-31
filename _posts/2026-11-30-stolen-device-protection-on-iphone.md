@@ -38,7 +38,7 @@ Some actions need Face ID or Touch ID, and the passcode won't do instead. They i
 - opening an app you've locked;
 - setting up a new device from this one, or moving an eSIM.
 
-Apple Pay is an exception: you can still pay with the passcode.
+Apple Pay is an exception: you can still pay with the passcode.{% include post-link.html slug="is-the-iphone-passwords-app-safe" prefix=" For more on the Passwords app, see " text="who can open your saved passwords" suffix="." %}
 
 {% include post-link.html slug="what-is-a-passkey" prefix="New to passkeys? See " text="what a passkey is and how it works on iPhone" suffix="." %}
 

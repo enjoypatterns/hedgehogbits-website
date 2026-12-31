@@ -50,7 +50,7 @@ Account numbers, insurance policy details, recovery codes for important accounts
 ## What a vault doesn't replace
 
 - **Official originals.** Keep physical documents and official copies where they belong.
-- **A password manager** for website logins. It is designed for filling passwords in apps and browsers.
+- **A password manager** for website logins. It is designed for filling passwords in apps and browsers.{% include post-link.html slug="is-the-iphone-passwords-app-safe" prefix=" Your iPhone comes with one: see " text="is the iPhone Passwords app safe?" suffix="" %}
 - **Your provider's records.** Medical and tax portals keep their own copies, and those are often the authoritative version.
 
 ## Related

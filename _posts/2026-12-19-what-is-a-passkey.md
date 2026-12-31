@@ -62,7 +62,7 @@ Apple also suggests setting up an *account recovery contact*: someone you trust 
 
 ### Your passcode now protects your accounts
 
-Your passcode can unlock your passkeys. So anyone who knows it and has your iPhone could sign in to your accounts as you. Keep your passcode to yourself, and turn on [Stolen Device Protection]({{ site.baseurl }}{% post_url 2026-11-30-stolen-device-protection-on-iphone %}), which requires Face ID or Touch ID for passwords and passkeys away from familiar places.
+Your passcode can unlock your passkeys. So anyone who knows it and has your iPhone could sign in to your accounts as you. Keep your passcode to yourself, and turn on [Stolen Device Protection]({{ site.baseurl }}{% post_url 2026-11-30-stolen-device-protection-on-iphone %}), which requires Face ID or Touch ID for passwords and passkeys away from familiar places.{% include post-link.html slug="is-the-iphone-passwords-app-safe" prefix=" For who else can get in, see " text="is the iPhone Passwords app safe?" suffix="" %}
 
 ### Your old password may still work
 
