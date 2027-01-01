@@ -29,7 +29,7 @@ Touch and hold an app, then tap **Require Face ID**. The app then needs your fac
 2. Tap **Require Face ID** (or **Require Touch ID**, or **Require Passcode**, depending on your iPhone).
 3. Tap **Require Face ID** again to lock it.
 
-To open it, tap it and use Face ID, Touch ID or your passcode. It locks again as soon as you quit it. To remove the lock, touch and hold the app and tap **Don't Require Face ID** ([Apple's guide](https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios)).
+To open it, tap it and use Face ID, Touch ID or your passcode. It locks again as soon as you quit it. To remove the lock, touch and hold the app and tap **Don't Require Face ID** ([Apple's guide](https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios)).{% include post-link.html slug="how-to-use-guided-access-on-iphone" prefix=" If you're only lending the phone for a few minutes, it can be quicker to keep it in one app with " text="Guided Access" suffix="." %}
 
 ### What else a lock hides
 
